@@ -1,0 +1,17 @@
+
+<div class="row">
+@for (item of products; track item.name) {
+<div class="col-md-4">
+<div class="card" style="width: 18rem;">
+  <img src='{{ item.image }}' class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{ item.title }}</h5>
+    <p class="card-text">{{item.price}}</p>
+    <a href='{{ item.link }}' class="btn btn-primary" target="_blank">click here to buy</a>
+  </div>
+</div>
+</div>
+} @empty {
+<li>There are no items.</li>
+}
+</div>
